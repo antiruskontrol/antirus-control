@@ -34,7 +34,7 @@
     - Консоль: маркери VERSION_POPUP_* ([UAFilter-UI])
     - Версія сторінки скрізь оновлена до 2.1.12
   Попередній опис (v2.1.11, кнопка сайту погоди):
-    - Нова 3-тя кнопка «Weather in Ukraine ↗» з лого (media/weather-logo.png)
+    - Нова 3-тя кнопка «Weather in Ukraine ↗» з лого (weather-logo.png)
       у ряду поруч із «Завантажити ZIP-архів»; клік — новий таб antiruskontrol.github.io/WeatherInUkraine/
     - Зелений неон при наведенні (як у кнопки ZIP); червоний неон лишився тільки в першої кнопки
     - Спливаюче вікно з описом фіч сайту погоди: поява через 0,75 с після наведення,
@@ -584,12 +584,12 @@ dialog.pt-modal::backdrop{background:rgba(0,0,0,.78)}
         <!-- Третя кнопка (v2.1.11): перехід на сайт погоди, зелений неон + вікно з описом при наведенні -->
         <div class="weather-wrap" id="weatherWrap">
             <a id="weatherBtn" href="https://antiruskontrol.github.io/WeatherInUkraine/" target="_blank" rel="noopener noreferrer" class="btn-logo-download btn-weather" aria-describedby="weatherPopup" style="width: 100% !important; height: 75px !important; display: inline-flex !important; justify-content: flex-start !important; align-items: center !important; box-sizing: border-box !important; padding: 10px 20px !important; background-color: rgba(255, 255, 255, 0.03) !important; border: 1px solid rgba(255, 255, 255, 0.15) !important; border-radius: 12px !important; text-decoration: none !important; transition: all 0.3s ease !important;">
-                <img src="media/weather-logo.png" alt="Лого Weather in Ukraine" width="50" height="50" style="width: 50px !important; height: 50px !important; object-fit: contain !important; margin-right: 15px !important;">
+                <img src="weather-logo.png" alt="Лого Weather in Ukraine" width="50" height="50" style="width: 50px !important; height: 50px !important; object-fit: contain !important; margin-right: 15px !important;">
                 <span style="color: #ffffff !important; font-weight: bold !important; font-size: 1.1rem !important; text-align: left !important;">Weather in Ukraine</span>
             </a>
             <div id="weatherPopup" class="weather-popup" role="group" aria-label="Про сайт Weather in Ukraine">
                 <div class="wp-head">
-                    <img src="media/weather-logo.png" alt="" width="40" height="40">
+                    <img src="weather-logo.png" alt="" width="40" height="40">
                     <div><strong>Weather in Ukraine</strong><span>Погода по всій Україні</span></div>
                 </div>
                 <ul>
@@ -1247,7 +1247,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ---- клік/дотик поза кнопкою закриває вікно
   document.addEventListener('pointerdown', e => { if (isOpen() && !wrap.contains(e.target)) hide('клік/дотик поза кнопкою'); });
 
-  // ---- діагностика лого (якщо файл media/weather-logo.png не залито на GitHub)
+  // ---- діагностика лого (якщо файл weather-logo.png не залито на GitHub)
   wrap.querySelectorAll('img').forEach(img => {
     const check = () => dbgW('WEATHER_LOGO_ERROR', 'не завантажилось ' + img.currentSrc + ' — перевірте, чи файл залито в media/ репозиторію');
     img.addEventListener('error', check);
