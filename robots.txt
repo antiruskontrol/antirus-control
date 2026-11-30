@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: href="https://antiruskontrol.github.io/4i4/ https://antiruskontrol.github.io/ antirus-control/sitemap.xml
