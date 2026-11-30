@@ -642,7 +642,27 @@ dialog.pt-modal::backdrop{background:rgba(0,0,0,.78)}
                     <li>Казимир Малевич, Марія Примаченко, Катерина Білокур, Георгій Нарбут, Іван Марчук</li>
                     <li>Повернення справжньої історії та популяризація української культури</li>
                 </ul>
-                <a class="wp-open" id="galOpenLink" href="https://antiruskontrol.github.io/4i4/exhibitions.html"bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/4i4/exhibitions.html" target="_blank" rel="noopener noreferrer">Відкрити галерею ↗</a>
+                <a class="wp-open" id="galOpenLink" href="id="galBtn" href="https://antiruskontrol.github.io/4i4/exhibitions.html" https://antiruskontrol.github.io/4i4/exhibitions.html" target="_blank" rel="noopener noreferrer">Відкрити галерею ↗</a>
+            </div>
+        </div>
+
+        <div class="weather-wrap" id="stuWrap">
+            <a id="stuBtn" href="id="galBtn" href="https://antiruskontrol.github.io/4i4/exhibitions.html" https://antiruskontrol.github.io/4i4/ index.html" target="_blank" rel="noopener noreferrer" class="btn-logo-download btn-bander" aria-describedby="stuPopup" style="width: 100% !important; height: 75px !important; display: inline-flex !important; justify-content: flex-start !important; align-items: center !important; box-sizing: border-box !important; padding: 10px 20px !important; background-color: rgba(255, 255, 255, 0.03) !important; border: 1px solid rgba(255, 255, 255, 0.15) !important; border-radius: 12px !important; text-decoration: none !important; transition: all 0.3s ease !important;">
+                <img src="4i4logo.png" alt="Лого АртВеб студія 4і4" width="50" height="50" style="width: 50px !important; height: 50px !important; object-fit: contain !important; margin-right: 15px !important;">
+                <span style="color: #ffffff !important; font-weight: bold !important; font-size: 1.1rem !important; text-align: left !important;">Студія «4і4» · Web &amp; AI</span>
+            </a>
+            <div id="stuPopup" class="weather-popup bander-popup" role="group" aria-label="Про АртВеб студію Чагарники і Чорнобривці">
+                <div class="wp-head">
+                    <img src="4i4logo.png" alt="" width="40" height="40">
+                    <div><strong>АртВеб студія «4і4»</strong><span>Чагарники і Чорнобривці</span></div>
+                </div>
+                <ul>
+                    <li>Веб-продакшн повного циклу: розробка сайтів, розширень та застосунків</li>
+                    <li>Команда тренованих AI-копілотів для пресейлу, оцінки бюджету та ризиків</li>
+                    <li>Створення інтерактивних цифрових галерей і віртуальних арт-виставок</li>
+                    <li>Автентичний український етно-модерн дизайн та інженерна точність</li>
+                </ul>
+                <a class="wp-open" id="stuOpenLink" href="id="galBtn" href="https://antiruskontrol.github.io/4i4/exhibitions.html" https://antiruskontrol.github.io/4i4/ index.html" target="_blank" rel="noopener noreferrer">Перейти в студію ↗</a>
             </div>
         </div>
     </div>
@@ -1383,6 +1403,19 @@ document.addEventListener('DOMContentLoaded', () => {
 <script>
 (function(){
   const w = document.getElementById('galWrap'), b = document.getElementById('galBtn'), p = document.getElementById('galPopup');
+  if (!w || !b || !p) return;
+  let st = null, ht = null;
+  const show = () => { clearTimeout(ht); p.classList.add('show'); };
+  const hide = () => { clearTimeout(st); st = null; ht = setTimeout(() => p.classList.remove('show'), 250); };
+  w.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') { clearTimeout(ht); st = setTimeout(show, 750); } });
+  w.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') hide(); });
+  b.addEventListener('focus', show);
+  w.addEventListener('focusout', e => { if (!w.contains(e.relatedTarget)) hide(); });
+})();
+</script>
+<script>
+(function(){
+  const w = document.getElementById('stuWrap'), b = document.getElementById('stuBtn'), p = document.getElementById('stuPopup');
   if (!w || !b || !p) return;
   let st = null, ht = null;
   const show = () => { clearTimeout(ht); p.classList.add('show'); };
