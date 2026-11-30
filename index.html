@@ -62,7 +62,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UAFilter — розширення, що розмиває російський текст і пропускає Shorts</title>
+    <title>UAFilter — розширення для блокування російського контенту в браузері та автоскіпу YouTube Shorts</title>
     <meta name="keywords" content="антірус, антірусконтроль, antirus, antiruscontrol, аналіз, погода,порівняння погоди, українське кіно, українські мультфільми,українські ігри, бандеризація, ігри українською, лагідна українізація, студія чагарники і чорнобривці, студія чіч,banderization, banderizzation, марко оцтович, афтіпа, розробник ">
     <meta name="description" content="UAFilter (Antirus-Control): браузерне розширення, яке автоматично розмиває російський текст на сайтах і пропускає YouTube Shorts. Безкоштовно, без збору даних.">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -525,6 +525,30 @@ dialog.pt-modal::backdrop{background:rgba(0,0,0,.78)}
 #alertModal{width:min(1100px,94vw);height:88vh}
 #alertFrame{flex:1;width:100%;border:0;background:#fff}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "UAFilter (Antirus-Control)",
+      "operatingSystem": "Windows, macOS, Linux (Chrome, Edge, Opera, Brave)",
+      "applicationCategory": "BrowserApplication",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "UAH" },
+      "description": "Браузерне розширення для інформаційної гігієни: автоматично розмиває російський текст на сайтах та пропускає російськомовні YouTube Shorts."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Які браузери підтримуються?", "acceptedAnswer": { "@type": "Answer", "text": "Chrome, Edge, Opera та Brave: усі браузери на основі Chromium." } },
+        { "@type": "Question", "name": "Чи збирає розширення дані?", "acceptedAnswer": { "@type": "Answer", "text": "Ні. Скрипт працює локально у вашому браузері, без зовнішніх серверів і збору персональної інформації." } },
+        { "@type": "Question", "name": "Як UAFilter пропускає YouTube Shorts?", "acceptedAnswer": { "@type": "Answer", "text": "Аналізує назви, описи та канали й автоматично перегортає російськомовний контент; лічильник скіпів видно в кутку екрана." } },
+        { "@type": "Question", "name": "Чому встановлення з ZIP-архіву?", "acceptedAnswer": { "@type": "Answer", "text": "Наразі розширення встановлюється вручну через режим розробника за інструкцією на сторінці." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="neon-vignette" style="position: fixed !important; top: 0 !important; left: 0 !important; width: 100vw !important; height: 100vh !important; z-index: 9999 !important; pointer-events: none !important; will-change: box-shadow;"></div>
@@ -600,7 +624,25 @@ dialog.pt-modal::backdrop{background:rgba(0,0,0,.78)}
                     <li>Грати можна просто в браузері</li>
                     <li>Є сторінки коментарів і донатів на підтримку проєкту</li>
                 </ul>
-                <a class="wp-open" id="bnOpenLink" href="https://antiruskontrol.github.io/BanderiZZation/index.html" target="_blank" rel="noopener noreferrer">Відкрити сайт ↗</a>
+                <a class="wp-open" id="bnOpenLink" href="id="bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/BanderiZZation/index.html" target="_blank" rel="noopener noreferrer">Відкрити сайт ↗</a>
+            </div>
+        </div>
+        <div class="weather-wrap" id="galWrap">
+            <a id="galBtn" href="https://antiruskontrol.github.io/4i4/exhibitions.html"bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/4i4/exhibitions.html" target="_blank" rel="noopener noreferrer" class="btn-logo-download btn-weather" aria-describedby="galPopup" style="width: 100% !important; height: 75px !important; display: inline-flex !important; justify-content: flex-start !important; align-items: center !important; box-sizing: border-box !important; padding: 10px 20px !important; background-color: rgba(255, 255, 255, 0.03) !important; border: 1px solid rgba(255, 255, 255, 0.15) !important; border-radius: 12px !important; text-decoration: none !important; transition: all 0.3s ease !important;">
+                <img src="id="bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/4i4/favicon.png" alt="Лого Галерея 4і4" width="50" height="50" style="width: 50px !important; height: 50px !important; object-fit: contain !important; margin-right: 15px !important;">
+                <span style="color: #ffffff !important; font-weight: bold !important; font-size: 1.1rem !important; text-align: left !important;">Галерея 4і4 (1900–1990)</span>
+            </a>
+            <div id="galPopup" class="weather-popup" role="group" aria-label="Про цифрову галерею українських художників 4і4">
+                <div class="wp-head">
+                    <img src="id="bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/4i4/favicon.png" alt="" width="40" height="40">
+                    <div><strong>Чагарники і Чорнобривці</strong><span>Українські художники ХХ ст.</span></div>
+                </div>
+                <ul>
+                    <li>Віртуальна експозиція геніїв українського мистецтва 1900–1990 років</li>
+                    <li>Казимир Малевич, Марія Примаченко, Катерина Білокур, Георгій Нарбут, Іван Марчук</li>
+                    <li>Повернення справжньої історії та популяризація української культури</li>
+                </ul>
+                <a class="wp-open" id="galOpenLink" href="https://antiruskontrol.github.io/4i4/exhibitions.html"bnBtn" href="https://antiruskontrol.github.io/BanderiZZation/ https://antiruskontrol.github.io/4i4/exhibitions.html" target="_blank" rel="noopener noreferrer">Відкрити галерею ↗</a>
             </div>
         </div>
     </div>
@@ -1336,6 +1378,19 @@ document.addEventListener('DOMContentLoaded', () => {
     alertM.showModal();
   });
   alertM.addEventListener('close', () => dbg('ALERT_CLOSE', 'вікно згорнуто, сторінка не змінювалась'));
+})();
+</script>
+<script>
+(function(){
+  const w = document.getElementById('galWrap'), b = document.getElementById('galBtn'), p = document.getElementById('galPopup');
+  if (!w || !b || !p) return;
+  let st = null, ht = null;
+  const show = () => { clearTimeout(ht); p.classList.add('show'); };
+  const hide = () => { clearTimeout(st); st = null; ht = setTimeout(() => p.classList.remove('show'), 250); };
+  w.addEventListener('pointerenter', e => { if (e.pointerType !== 'touch') { clearTimeout(ht); st = setTimeout(show, 750); } });
+  w.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') hide(); });
+  b.addEventListener('focus', show);
+  w.addEventListener('focusout', e => { if (!w.contains(e.relatedTarget)) hide(); });
 })();
 </script>
 </body>
