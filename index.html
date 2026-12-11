@@ -550,6 +550,11 @@ dialog.pt-modal::backdrop{background:rgba(0,0,0,.78)}
 
         <h1 style="opacity: 0.6;">UAFilter (Antirus-Control)</h1>
         <p class="tagline">Браузерне розширення для інформаційної гігієни. Автоматично розмиває російський текст на сайтах та пропускає YouTube Shorts.</p>
+        <div class="hero-btns hero-btns-top" role="group" aria-label="Патріотичні кнопки" style="margin: 18px auto 22px;">
+            <button type="button" class="hero-btn hero-honor">Шана Героям</button>
+            <button type="button" class="hero-btn hero-glory">Слава Героям</button>
+            <button type="button" class="hero-btn hero-alert">Тривога в Україні</button>
+        </div>
                <div class="buttons-container" style="display: flex !important; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 20px; width: 100%;">
         
         <!-- Перша кнопка (Червона за замовчуванням) -->
@@ -1381,6 +1386,9 @@ document.addEventListener('DOMContentLoaded', () => {
     alertM.showModal();
   });
   alertM.addEventListener('close', () => dbg('ALERT_CLOSE', 'вікно згорнуто, сторінка не змінювалась'));
+  document.querySelectorAll('.hero-btns-top .hero-honor').forEach(b => b.addEventListener('click', () => honorBtn?.click()));
+  document.querySelectorAll('.hero-btns-top .hero-glory').forEach(b => b.addEventListener('click', () => gloryBtn?.click()));
+  document.querySelectorAll('.hero-btns-top .hero-alert').forEach(b => b.addEventListener('click', () => alertBtn?.click()));
 })();
 </script>
 <script>
