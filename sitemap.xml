@@ -7,8 +7,12 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://antiruskontrol.github.io/antirus-control/</image:loc>
-      <image:title>WeatherInUkraine — порівняння погоди по днях в містах України</image:title>
+      <image:loc>https://antiruskontrol.github.io/antirus-control/antirus-banner.png</image:loc>
+      <image:title>Позбавимо русню монетизації контенту!</image:title>
+    </image:image>  
+     <image:image>
+      <image:loc>https://antiruskontrol.github.io/antirus-control/favicon.png</image:loc>
+      <image:title>UAFilter (Antirus-Control) — блокування російського контенту</image:title>
     </image:image>      
   </url>
 </urlset>
